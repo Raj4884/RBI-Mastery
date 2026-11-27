@@ -1,0 +1,2 @@
+{"id": "q001", "question": "REPLACE: a question a bank compliance officer might ask, in your own words", "doc_id": "169md", "pages": [1], "split": "dev", "category": "numeric"}
+{"id": "q002", "question": "REPLACE: a paraphrase that does not copy the wording of the page", "doc_id": "169md", "pages": [1], "split": "test", "category": "procedure"}

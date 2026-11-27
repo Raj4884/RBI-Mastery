@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+
+# Downloaded RBI documents and derived data stay local
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/index/
+data/demo/
+data/manifest.csv
+
+# Keep committed eval results; ignore the demo output
+results/demo/
+.DS_Store

@@ -1,0 +1,12 @@
+{"id": "d01", "question": "Within how many working days must customer identity verification be completed?", "doc_id": "demo_kyc", "pages": [2], "category": "numeric"}
+{"id": "d02", "question": "How often must high risk customers be reviewed?", "doc_id": "demo_kyc", "pages": [3], "category": "numeric"}
+{"id": "d03", "question": "For how long must transaction records be retained?", "doc_id": "demo_kyc", "pages": [4], "category": "numeric"}
+{"id": "d04", "question": "What is the maximum spread over the benchmark for small business loans?", "doc_id": "demo_lending", "pages": [2], "category": "numeric"}
+{"id": "d05", "question": "How often must the floating interest rate be reset?", "doc_id": "demo_lending", "pages": [3], "category": "numeric"}
+{"id": "d06", "question": "Can a prepayment penalty be charged on floating rate loans to individuals?", "doc_id": "demo_lending", "pages": [4], "category": "yes_no"}
+{"id": "d07", "question": "How quickly must a provider notify the regulated entity of a security incident?", "doc_id": "demo_outsourcing", "pages": [3], "category": "numeric"}
+{"id": "d08", "question": "How long does the entity have to submit a root cause analysis?", "doc_id": "demo_outsourcing", "pages": [3], "category": "numeric"}
+{"id": "d09", "question": "What must an exit plan allow within one hundred and eighty days?", "doc_id": "demo_outsourcing", "pages": [4], "category": "procedure"}
+{"id": "d10", "question": "Who reports to the Board on compliance with the due diligence directions?", "doc_id": "demo_kyc", "pages": [1], "category": "scope"}
+{"id": "d11", "question": "What documents are required to onboard a company customer?", "doc_id": "demo_kyc", "pages": [2], "category": "procedure"}
+{"id": "d12", "question": "How often must the outsourcing policy be approved by the Board?", "doc_id": "demo_outsourcing", "pages": [1], "category": "numeric"}
