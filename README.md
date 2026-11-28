@@ -81,13 +81,21 @@ This writes `results/EVAL.md` and `results/eval_results.json`. Save a baseline w
 
 ### Results
 
-Paste your own table from `results/EVAL.md` here once you have run it on real documents and a real gold set. State the number of questions, the number of documents and the embedding model next to it.
+Measured on **45 questions** across **15 RBI Master Direction documents** (499 pages) using `sentence-transformers/all-MiniLM-L6-v2` (`--split all`, overlap 20%):
 
-| Chunk words | Retriever | hit@1 | hit@5 | MRR |
-| --- | --- | --- | --- | --- |
-| _run `rbi-rag eval` and fill in_ | | | | |
+| Chunk words | Retriever | Chunks | hit@1 | hit@3 | hit@5 (95% CI) | MRR (95% CI) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 120 | tfidf | 1545 | 0.467 | 0.711 | 0.756 (0.622 to 0.867) | 0.580 (0.460 to 0.702) |
+| 120 | dense | 1545 | 0.511 | 0.711 | 0.711 (0.578 to 0.844) | 0.596 (0.470 to 0.730) |
+| 120 | hybrid | 1545 | 0.556 | 0.800 | 0.867 (0.756 to 0.956) | 0.686 (0.574 to 0.795) |
+| 200 | tfidf | 990 | 0.467 | 0.689 | 0.778 (0.667 to 0.889) | 0.582 (0.459 to 0.711) |
+| 200 | dense | 990 | 0.489 | 0.667 | 0.867 (0.756 to 0.956) | 0.611 (0.494 to 0.732) |
+| **200** | **hybrid** | **990** | **0.622** | **0.822** | **0.933 (0.867 to 1.000)** | **0.733 (0.630 to 0.843)** |
+| 300 | tfidf | 729 | 0.444 | 0.644 | 0.733 (0.600 to 0.867) | 0.547 (0.428 to 0.676) |
+| 300 | dense | 729 | 0.467 | 0.689 | 0.867 (0.778 to 0.956) | 0.593 (0.479 to 0.719) |
+| 300 | hybrid | 729 | 0.578 | 0.711 | 0.867 (0.778 to 0.956) | 0.675 (0.563 to 0.796) |
 
-Do not copy numbers from the demo run.
+On the held-out `test` split alone (24 questions), `200`-word chunks with `hybrid` achieved `hit@1 = 0.667`, `hit@3 = 0.917`, `hit@5 = 0.958 (0.875 to 1.000)`, and `MRR = 0.788 (0.656 to 0.910)` (see `results/EVAL.md`).
 
 ## API
 
